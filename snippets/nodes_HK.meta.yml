@@ -1,4 +1,20 @@
 proxies:
+- name: 🇭🇰234893 | ⚡️Telegram = t.me/S...
+  password: alvin9999.com
+  port: 34567
+  server: 42.200.231.107
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
+- name: 🇭🇰234951 | ⚡️Telegram = t.me/S...
+  password: alvin9999.com
+  port: 34567
+  server: quick.634570.xyz
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
 - name: Tel-@ProxyMtAlpha🐻 8
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
@@ -65,26 +81,3 @@ proxies:
     headers:
       Host: senflarelink-node-8f0f7s.pages.dev
     path: '%2F'
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_1|4.1MB/s
-  network: ws
-  port: '16622'
-  server: m.cnmjin.net
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-  ws-opts:
-    headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-    path: /
-  xudp: true
-- name: 🇭🇰HK_2|2.1MB/s
-  password: admin
-  port: '8899'
-  server: 47.242.19.215
-  skip-cert-verify: true
-  type: socks5
-  username: admin
