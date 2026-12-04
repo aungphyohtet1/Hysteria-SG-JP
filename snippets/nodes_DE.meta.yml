@@ -7,23 +7,6 @@ proxies:
   sni: node.unlocknet.store
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: 🇩🇪DE_1|1.3MB/s
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: '!!str a2c90a606765ae2f'
-  server: main.novaencrypt.com
-  servername: main.novaencrypt.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  xudp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -31,22 +14,20 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api.v1.StreamService
-  name: 🇩🇪DE_3|1.1MB/s
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: '!!str a2c90a606765ae2f'
-  server: 88.216.211.210
-  servername: main.novaencrypt.com
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+- name: 🇩🇪DE_3|3.0MB/s
+  password: ''
+  port: '12345'
+  server: 141.147.19.47
+  skip-cert-verify: true
+  type: http
+  username: ''
 - name: DE_speednode_0003
   password: None
   port: 443
