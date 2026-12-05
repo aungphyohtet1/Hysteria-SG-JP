@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇰🇷KR_1|1.9MB/s
+  name: 韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -11,12 +11,12 @@ proxies:
   servername: erp.earsheen.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
   uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
 - auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  name: 🇰🇷KR_2|2.5MB/s
+  name: 韩国2|@ripaojiedian
   password: LYJ3SvPxkqdHy1HvgeJcPfFU
   port: 443
   server: kd1.kr.fastline0927.com
