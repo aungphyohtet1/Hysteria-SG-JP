@@ -7,25 +7,94 @@ proxies:
   sni: node.unlocknet.store
   tls: false
   type: hysteria2
-- name: US_speednode_0027
+- client-fingerprint: firefox
+  name: 🇩🇪DE_1|1.9MB/s
+  network: xhttp
   port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: r9.pythonmakemigreat.wiki
+  servername: assets.study.golangwikito.cfd
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: DK_speednode_0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: assets.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_2|1.3MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+    short-id: '!!str 39496c3904d5ab31'
+  server: 46.29.251.47
+  servername: a8083et.de21.nodegate.club
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 🇩🇪DE_3|3.0MB/s
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_3|1.2MB/s
+  network: xhttp
+  port: '8443'
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: '!!str '
+  server: r6.pythonmakemigreat.wiki
+  servername: assets.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_4|2.2MB/s
+  network: xhttp
+  port: '443'
+  server: 212.16.92.54
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
+  xhttp-opts:
+    host: mother-earth.fyi
+    mode: packet-up
+    path: /api/v1/uploadFile
+    reuse-settings:
+      c-max-reuse-times: 16-32
+      h-keep-alive-period: 300
+      h-max-request-times: 30-60
+      h-max-reusable-secs: 60-180
+      max-connections: 32-64
+    x-padding-bytes: 100-1000
+    x-padding-key: _dc
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+  xudp: true
+- name: 🇩🇪DE_5|2.9MB/s
   password: ''
-  port: '12345'
-  server: 141.147.19.47
+  port: '443'
+  server: 149.36.50.129
   skip-cert-verify: true
+  tls: true
   type: http
   username: ''
 - name: DE_speednode_0003
