@@ -6,3 +6,10 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇬🇧GB_2|1.2MB/s
+  password: ''
+  port: '9052'
+  server: 157.90.113.23
+  skip-cert-verify: true
+  type: socks5
+  username: ''
