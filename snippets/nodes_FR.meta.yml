@@ -9,64 +9,35 @@ proxies:
   sni: 130.49.179.132
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇫🇷FR_1|4.3MB/s
+  name: 🇫🇷FR_1|2.9MB/s
   network: tcp
   port: 443
   reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: '!!str ee91aef543760cea'
-  server: fr3.starmy.store
-  servername: fr3.starmy.store
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.224.47.81
+  servername: crops-video.download
   tls: true
   type: vless
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇫🇷FR_2|3.9MB/s
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 🇫🇷FR_2|1.6MB/s
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: '!!str ee91aef543760cea'
-  server: 194.122.84.180
-  servername: fr3.starmy.store
-  tls: true
-  type: vless
+  password: 5GLNLmNZFM
+  port: '8443'
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_3|2.3MB/s
-  password: dongtaiwang.com
-  port: 24667
-  server: 62.210.124.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇫🇷FR_4|1.8MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇫🇷FR_5|2.7MB/s
+  name: 🇫🇷FR_3|2.2MB/s
   network: tcp
   port: '443'
   reality-opts:
@@ -80,31 +51,17 @@ proxies:
   uuid: 3fca127d-f515-4afe-8742-32478fc784e4
   xudp: true
 - alpn:
-  - h2
-  client-fingerprint: ios
-  name: 🇫🇷FR_6|2.7MB/s
-  password: 5GLNLmNZFM
-  port: '8443'
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇫🇷FR_7|4.2MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str '
-  server: 9.247.23.186
-  servername: crops-video.download
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  xudp: true
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 🇫🇷FR_4|1.6MB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
@@ -112,3 +69,19 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇫🇷FR_6|4.0MB/s
+  password: 'null'
+  port: '6103'
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇫🇷FR_7|3.1MB/s
+  password: 'null'
+  port: '8090'
+  server: 80.124.109.22
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'

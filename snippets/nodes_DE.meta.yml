@@ -1,47 +1,41 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_1|4.1MB/s
-  network: tcp
+- name: 🇩🇪 德国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
+  server: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: de004.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_5|1.8MB/s
+  network: xhttp
+  port: '443'
   reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: '!!str 8c69d2534718cd95'
+  server: 3e043ex.de40.hopnode.icu
+  servername: 3e043ex.de40.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: chrome
-  name: 🇩🇪DE_13|1.5MB/s
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: '20003'
-  server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  tls: true
-  type: trojan
-  udp: true
-- name: 🇩🇪DE_3|4.2MB/s
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  xhttp-opts:
+    mode: auto
+    path: /9af41b71538f
+  xudp: true
+- name: US_speednode_0027
   port: 443
-  server: 54.93.37.151
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
   server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0004
-  port: 9002
-  server: 158.173.154.1
   skip-cert-verify: true
   tls: true
   type: http
@@ -54,55 +48,34 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_7|1011KB/s
-  port: 19482
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  sni: swdist.apple.com
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_8|3.6MB/s
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: 212.17.225.65
-  servername: ger10.starmy.store
-  skip-cert-verify: false
-  sni: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 - client-fingerprint: chrome
   encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_11|4.1MB/s
-  network: tcp
+  name: 🇩🇪DE_11|1.8MB/s
+  network: xhttp
   port: '443'
   reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: 212.17.225.65
-  servername: ger10.starmy.store
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: '!!str 8c69d2534718cd95'
+  server: 217.11.164.93
+  servername: 3e043ex.de40.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  xhttp-opts:
+    mode: auto
+    path: /9af41b71538f
   xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇩🇪DE_12|3.9MB/s
+  name: 🇩🇪DE_12|4.6MB/s
   obfs: ''
   obfs-password: ''
   password: 96c05d38-f509-4968-8970-4a11918983ec
@@ -112,3 +85,57 @@ proxies:
   sni: de.alderfield.apruxdomain.xyz
   type: hysteria2
   up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇩🇪DE_13|4.8MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  port: '443'
+  server: 177.3.221.167
+  skip-cert-verify: true
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  type: hysteria2
+  up: ''
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ef359a01db50
+  name: 🇩🇪DE_14|3.0MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
+    short-id: '!!str 9e2a54a22596a95d'
+  server: fdd919g.de40.hopnode.icu
+  servername: fdd919g.de40.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  xudp: true
+- name: 🇩🇪DE_15|3.7MB/s
+  password: 'null'
+  port: '9002'
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_16|2.1MB/s
+  network: ws
+  port: '443'
+  server: quiz.int.vidio.com.ex33r.eu.cc
+  servername: quiz.int.vidio.com.ex33r.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
+  ws-opts:
+    headers:
+      Host: quiz.int.vidio.com.ex33r.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.106 Safari/537.36
+    path: /id-pusat
+  xudp: true
