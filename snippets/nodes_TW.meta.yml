@@ -17,7 +17,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼TW_1|2.1MB/s
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -25,14 +25,6 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 🇹🇼TW_2|1.3MB/s
-  password: x
-  port: '7125'
-  server: by-us-fmt-5-edge-0.bringyour.com
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 06H4KPD7D5EQ3JLIGNE35NG57R9JSI98S42IG0BMCQQFLJJJL9C7HPT974
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: TW_speednode_0026
