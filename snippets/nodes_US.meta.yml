@@ -1,10 +1,31 @@
 proxies:
+- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  name: ❓Other_1|1.8MB/s
+  obfs: salamander
+  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: true
+  sni: portal-702s5.tokmods.top
+  tls: false
+  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
+  tls: false
+  type: hysteria2
+- name: 🇺🇸US-🚀@VPNine1
+  obfs: salamander
+  obfs-password: salamander
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: true
+  sni: portal-702s5.tokmods.top
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -48,6 +69,26 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
+  name: 🇺🇸 美国|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: '!!str 4bf84b30'
+  server: 172.235.51.71
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
   network: ws
@@ -81,26 +122,53 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  name: 🇺🇸US_1|2.5MB/s
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: true
-  sni: portal-702s5.tokmods.top
-  type: hysteria2
 - client-fingerprint: chrome
-  name: 🇺🇸US_2|3.7MB/s
-  network: tcp
-  password: 8d6e558e-1095-4286-90c9-954ca0d77e9b
-  port: '29375'
-  server: daishu8.nanmei56654.com
+  flow: ''
+  name: 美国|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: '!!str 4bf84b30'
+  server: 172.235.51.71
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- name: 🇺🇸US_1|1.5MB/s
+  port: 9443
+  server: 38.95.111.226
   skip-cert-verify: true
-  sni: www.itunes.com
-  type: trojan
+  tls: true
+  type: http
+- alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /3x
+  name: 🇺🇸US_2|2.4MB/s
+  network: http
+  port: '52080'
+  server: 107.172.18.132
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+  xudp: true
+- name: 🇺🇸US_3|2.2MB/s
+  password: wxm83mqupmpl
+  port: '44445'
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.22.22
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
