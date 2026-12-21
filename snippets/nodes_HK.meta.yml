@@ -8,7 +8,7 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- name: 🇭🇰HK_1|4.6MB/s
+- name: 香港1|@ripaojiedian
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
