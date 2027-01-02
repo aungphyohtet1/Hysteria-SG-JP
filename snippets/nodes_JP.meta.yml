@@ -221,15 +221,28 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_1|2.2MB/s
-  obfs: salamander
-  obfs-password: 9mckbgfr60oe8ff5
-  password: q2gz76wp7x967wzh
-  port: '49307'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇯🇵JP_1|5.3MB/s
+  network: xhttp
+  port: 443
   server: 13.159.19.63
-  skip-cert-verify: false
-  sni: 3x-iu.huanghaha.ccwu.cc
-  type: hysteria2
-  up: ''
+  servername: 3x-iu.huanghaha.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 260ba68f-e387-4675-95ae-4d03869763cd
+  xhttp-opts:
+    host: 3x-iu.huanghaha.ccwu.cc
+    mode: auto
+    path: /xhttp
+- name: 🇯🇵JP_2|1.0MB/s
+  password: d97d007d55ba3d5ce8184c626c036550
+  port: 8444
+  server: 168.110.45.7
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: anytls
+  udp: true

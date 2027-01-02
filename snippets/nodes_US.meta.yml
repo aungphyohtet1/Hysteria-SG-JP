@@ -76,46 +76,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_1|1001KB/s
-  port: 35678
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: 🇺🇸US_2|1.2MB/s
-  password: ''
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇺🇸US_3|1.8MB/s|K001-260618
-  password: ''
-  port: 443
-  server: 167.88.60.242
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇺🇸US_4|2.3MB/s
-  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
-  port: '5443'
-  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
 - name: US_speednode_0066
   password: 'null'
   port: 9002
